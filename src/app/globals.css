@@ -75,6 +75,32 @@ body {
   51%, 100% { opacity: 0; }
 }
 
+/* WhatsApp FAB: subtle bounce every 5s to draw attention */
+@keyframes whatsapp-attention {
+  0%, 12%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  3% {
+    transform: translateY(-8px) scale(1.06);
+  }
+  6% {
+    transform: translateY(0) scale(1);
+  }
+  9% {
+    transform: translateY(-4px) scale(1.03);
+  }
+}
+
+.whatsapp-bounce-icon {
+  animation: whatsapp-attention 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-bounce-icon {
+    animation: none;
+  }
+}
+
 @layer components {
   .btn-primary {
     @apply inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-[var(--foreground)] text-[var(--background)] font-medium text-body transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] focus-visible:ring-offset-2;

@@ -8,12 +8,10 @@ import { MOTION } from "@/lib/motion";
 
 const navLinks = [
   { href: "#about", label: "About" },
+  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
-  { href: "#production", label: "Production" },
-  { href: "#community", label: "Community" },
   { href: "#skills", label: "Skills" },
   { href: "#philosophy", label: "Philosophy" },
-  { href: "#publications", label: "Publications" },
   { href: "#contact", label: "Contact" },
 ];
 

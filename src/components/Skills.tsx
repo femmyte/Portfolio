@@ -14,10 +14,10 @@ export default function Skills() {
       <div className="mx-auto max-w-6xl">
         <motion.div {...scrollReveal} className="mb-16">
           <p className="text-label font-medium uppercase tracking-widest text-[var(--muted-foreground)] mb-3">
-            What I do
+            Tools & technologies
           </p>
           <h2 id="skills-heading" className="text-display font-bold text-[var(--foreground)]">
-            Skills
+            Technical skills
           </h2>
         </motion.div>
         <motion.div

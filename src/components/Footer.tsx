@@ -6,10 +6,11 @@ import { scrollReveal } from "@/lib/motion";
 
 const footerNav = [
   { href: "#about", label: "About" },
+  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#production", label: "Production" },
-  { href: "#community", label: "Community" },
-  { href: "#skills", label: "Skills" },
+  { href: "#skills", label: "Technical" },
+  { href: "#soft-skills", label: "Soft skills" },
   { href: "#contact", label: "Contact" },
 ];
 

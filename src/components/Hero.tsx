@@ -6,6 +6,9 @@ import { motion } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import { MOTION } from "@/lib/motion";
 
+const CV_URL =
+  "https://docs.google.com/document/d/15NiiuDwL8KiD1yCfY_h9KTskgVbzdxCMTHoVwdPxOxg/edit?usp=sharing";
+
 const ROLES = ["Cloud Engineer", "Fullstack Developer", "Data Engineer"];
 
 function TypingRole() {
@@ -131,6 +134,14 @@ export default function Hero() {
             >
               Work with me
             </Link>
+            <a
+              href={CV_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary"
+            >
+              View my CV
+            </a>
           </motion.div>
         </div>
 
